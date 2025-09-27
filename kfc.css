@@ -1,0 +1,132 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+nav{
+    background-color: white;
+    box-shadow: 5px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+
+}
+
+.nav_left img {
+    width: 200px;
+}
+
+.nav_center {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 50px;
+    font-size: larger;
+
+}
+
+.nav_center select {
+    font-weight: bold;
+    font-size: larger;
+    border: none;
+}
+
+.nav_right{
+    display: flex;
+    align-items: center;
+}
+
+.nav_right button {
+    height: 50px;
+    width: 120px;
+    border-radius: 40px;
+}
+
+.nav_right img {
+    margin-left: 10px;
+    width: 100px;
+}
+
+a {
+    color: black;
+    
+}
+
+.contents{
+    display: flex;
+    flex-direction: column;
+}
+
+.content1 img{
+width: 100%;
+}
+
+.content2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content2 .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 250px;
+    background-color: whitesmoke;
+    font-size: x-large;
+}
+
+hr {
+    border-color: red;
+}
+
+.content2 .card .line {
+    font-size: larger;
+}
+
+.content3{
+    margin-left: 100px;
+    font-size: large;
+}
+
+.content3 p{
+    font-weight: bold;
+}
+
+.content3 span{
+    color: red;
+}
+
+.content3 li{
+    margin: 20px;
+}
+
+.content3 .tes1{
+    font-weight: normal;
+}
+
+.content4 {
+    background-color: #101828;
+    color: white;
+}
+
+.content4_1 {
+    margin: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content4_1 .layanana{
+    display: flex;
+    flex-direction: column;
+}
+
+.content4_1
